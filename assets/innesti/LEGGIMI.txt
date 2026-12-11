@@ -1,0 +1,12 @@
+Lastre provvisorie di Rafael, in attesa del sì di Cristiano.
+
+camera.png
+La Camera di decompressione, al posto del corridoio quando si entra. Non è filtrata di nuovo: la lastra è già fredda.
+
+meret.png
+Ritaglio con trasparenza. La testa è intorno a x 1050 su 1792, così non cade sotto le echo-card.
+
+sigillo.png
+L'oggetto del sigillo, ritagliato. Non sostituisce l'anello del reattore.
+
+Se un file manca, resta il segnaposto dichiarato.
